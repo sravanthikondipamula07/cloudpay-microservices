@@ -1,0 +1,12 @@
+
+version: "3.9"
+services:
+  payments-api:
+    build: ./payments-api
+    ports: [ "5210:8080" ]
+  ledger-api:
+    build: ./ledger-api
+    ports: [ "5220:8080" ]
+  gateway-api:
+    build: ./gateway-api
+    ports: [ "5230:8080" ]
